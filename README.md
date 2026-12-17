@@ -22,7 +22,7 @@
 #### ...my recent tech stacks across personal and professional projects have included:
 - MySQL, Redis, PostgreSQL, Supabase
 - Python, Flask, SQLAlchemy, pyrefly, ruff, poetry
-- TypeScript, Remix (v2), React Native, React Router, Tanstack Start, Expo, Next.js, pnpm, oxlint, oxfmt
+- TypeScript, React Native, React Router, Tanstack Start, Expo, Next.js, pnpm, vite+
 - GitHub Actions, Sentry, DigitalOcean, Render, Cloudflare Workers, Docker
 
 #### ...I've been focused on:
@@ -61,7 +61,7 @@
   <tr>
     <td align="center">
     
-[![51% complete](https://geps.dev/progress/51?dangerColor=800000&warningColor=ff9900&successColor=006600)](https://github.com/gepser/markdown-progress)
+[![61% complete](https://geps.dev/progress/61?dangerColor=800000&warningColor=ff9900&successColor=006600)](https://github.com/gepser/markdown-progress)
     </td>
   </tr>
 </table>
